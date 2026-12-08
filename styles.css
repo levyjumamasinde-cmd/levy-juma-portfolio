@@ -571,3 +571,45 @@ footer a {
     }
 }
 
+
+.tables-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+.table-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #dce5ef;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.table-card h3 {
+    margin-bottom: 18px;
+}
+
+.table-card table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-card th,
+.table-card td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #dce5ef;
+}
+
+.table-card th {
+    background: var(--navy);
+    color: white;
+}
+
+@media (max-width: 900px) {
+    .tables-grid {
+        grid-template-columns: 1fr;
+    }
+}
